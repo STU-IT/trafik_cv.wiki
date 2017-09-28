@@ -1,1 +1,4 @@
-Welcome to the trafik_cv wiki!
+# Her starter wiki'en om Trafik Tællings projektet med OpenCV
+
+* GadeVideoer
+
